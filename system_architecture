@@ -1,0 +1,32 @@
+digraph SystemArchitecture {
+	rankdir=TB size=8
+	A [label="Fish Market Dataset
+(CSV Input)"]
+	B [label="Data Ingestion
+Import Dataset
+Pandas & NumPy"]
+	C [label="Data Preprocessing
+• Missing Values
+• Duplicate Removal
+• Data Filtering"]
+	D [label="Statistical Analysis
+Mean
+Median
+Variance
+Std Dev"]
+	E [label="Correlation Analysis
+Morphometric Scaling"]
+	F [label="Data Visualization
+Histogram
+Scatter Plot
+Heatmap
+Boxplot"]
+	G [label="Result Interpretation
+Statistical Insights"]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+	E -> F
+	F -> G
+}

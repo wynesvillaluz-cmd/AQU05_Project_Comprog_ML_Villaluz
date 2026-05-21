@@ -1,0 +1,13 @@
+digraph {
+	A [label="Data Ingestion"]
+	B [label="Data Cleaning"]
+	C [label="Statistical Analysis"]
+	D [label=Visualization]
+	E [label="Correlation Analysis"]
+	F [label="Output Generation"]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+	E -> F
+}

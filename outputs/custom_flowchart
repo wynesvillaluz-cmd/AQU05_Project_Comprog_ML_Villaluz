@@ -1,0 +1,17 @@
+digraph ML_Project_Pipeline {
+	rankdir=TB size="8,12"
+	node [color=black fillcolor=lightblue fontname=Arial fontsize=12 shape=box style="rounded,filled"]
+	A [label="Fish Dataset (.csv)"]
+	B [label="Data Collection"]
+	C [label="Data Cleaning & Filtering"]
+	D [label="Feature Processing"]
+	E [label="Statistical Preparation"]
+	F [label="Morphometric Analysis"]
+	G [label="Graphs & Results"]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+	E -> F
+	F -> G
+}

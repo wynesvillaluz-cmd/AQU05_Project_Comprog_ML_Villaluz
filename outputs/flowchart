@@ -1,0 +1,17 @@
+digraph Flowchart {
+	rankdir=TB
+	node [color=navy fillcolor=lightblue fontname=Arial fontsize=12 shape=oval style=filled]
+	A [label="Fish Dataset (.csv)"]
+	B [label="Data Acquisition"]
+	C [label="Data Validation"]
+	D [label="Feature Processing"]
+	E [label="Statistical Computation"]
+	F [label="Morphometric Analysis"]
+	G [label="Visualization & Reports"]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+	E -> F
+	F -> G
+}
